@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+    <script src="./js/script.js"></script>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a href="index.html">Portfólio</a></li>
+                <li><a href="formacao.html" >Formação</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Divisões semânticas (de significado)/marcação para os motores de busca -->
+    <main> 
+        <section>
+            <!-- Formulário para Contato -->
+            <h1>Contato</h1>
+            <form id="contato-form">
+                <input type="text" id="nome" placeholder="Nome" required>  <!-- Required torna esse campo obrigatório -->
+                <input type="email" id="email" placeholder="E-mail" required>
+                <textarea id="mensagem" placeholder="Escreva uma mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+
+            <!-- Links para Contato -->
+            <div class="contato-links">
+                <p>E-mail: <a href="mailto:lucianasarainunes@gmail.com">lucianasarainunes@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/luciana-s-648292b3/" target="_blank">https://www.linkedin.com/in/luciana-s-648292b3/</a></p>
+                <p>GitHub: <a href="https://github.com/LuSN23" target="_blank">https://github.com/LuSN23</a></p>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>2026 - Desenvolvido por Luciana Sarai Nunes</p>
+        <div class="footer-links">
+            <a href="https://github.com/LuSN23" target="_blank">GitHub</a>
+            <a href="mailto:lucianasarainunes@gmail.com">Contato</a>
+            <a href="#topo">Voltar ao topo</a>
+        </div>
+    </footer>
+</body>
+</html>

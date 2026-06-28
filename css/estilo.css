@@ -1,0 +1,404 @@
+@charset "UTF-8";  /* Indica o tipo de conjunto de caracteres sendo usado, o UTF-8 */
+
+
+/* Notebooks e Desktops */
+/* Corpo inteiro do documento */
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0; 
+    padding-top: 70px; 
+    text-align: center;
+    display: flex;  /* o elemento pai como flex para poder aplicar regras nos filhos */
+    flex-direction: column;
+    min-height: 100vh; 
+  }
+  
+  main {
+    flex: 1;  /* ocupa o espaço disponível, 1 = 100% */
+    
+  }
+
+  /* Header */
+  /* Menu */
+  nav {
+    background-color: rgba(38, 70, 83, 0.9);  /* Aplicação de transparência no menu */
+    padding: 1.5rem 1rem;
+    position: fixed;                        /* a posição do menu fica fixa na tela */
+    top: 0;    
+    width: 100%;    
+    z-index: 1000;                          /* faz com que o menu fique sobre todas as outras coisas */  
+    border-radius: 3px;   
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center; 
+    gap: 1.7rem;
+    margin: 0;
+    padding: 0 0;
+  }
+
+  nav li {
+    margin: 0 1.5rem;
+  }
+
+  nav a {
+    color: #F4F4F4; 
+    font-size: 1.5rem;
+    text-decoration: none;   /* retira os "efeites" do texto, no caso do link */
+    font-weight: 500;
+    transition: color 0.3s;  /* aplica uma transição suave */
+  }
+
+  nav a:hover {
+    color: #E76F51; 
+  }
+
+  /* Classe para ativar o estilo de borda para destacar a página atual aberta no Menu */
+  nav a.ativo {
+    border-bottom: 2px solid #E76F51;
+  }
+
+
+  /* Seções */
+  section {
+    padding: 4rem 2rem;
+    max-width: 900px;
+    margin: auto;
+  }
+
+  section h1 {
+    color: #264653;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+  }
+
+  section ul {
+    list-style: none;                
+    padding: 0;
+    margin: 2rem 0;
+  }
+
+  /* FORMAÇÃO */
+  section li {
+    background-color: #f4f4f4;      
+    margin-bottom: 1rem;             
+    padding: 1rem;                   
+    border-left: 4px solid #2A9D8F;  
+    border-radius: 4px;
+    text-align: left;                
+    transition: background 0.3s;      /* Mudança suave/mais lenta da cor de fundo dos itens da lista */
+  }
+
+  section li:hover {
+    background-color: #e0e0e0;      
+  }
+
+  li.certificado {
+   all: unset;                    /* Para limpar todas as estilizações anteriores */  
+   display: block;                /* Para assumir tamanho de bloco e pegar a linha inteira */
+   padding-bottom: 0.5rem;
+  }
+
+  li.certificado:hover {
+    background-color: initial;  /* Para colocar a propriedade em seu estágio inicial e tirar o efeito de hover dela */
+  }
+
+  /* PORTFÓLIO */
+  .card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+
+  /* Ajuste para deixar todas as imagens de preview num tamanho padrão, cobrindo todo o espaço de fundo para img */
+  .card-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+  }
+
+  .card h2 {
+    color: #2A9D8F; 
+    margin-bottom: 1rem;
+  }
+
+  .card p {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+
+  .card-buttons {
+    margin-top: 1rem;
+  }
+
+  .botao {
+    display: inline-block;
+    margin: 6px;
+    padding: 10px 16px;
+    background-color: #2A9D8F;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s;
+  }
+
+  .botao:hover {
+    background-color: #1f7a70;
+  }
+
+
+  /* CONTATO */
+
+  section h1 {       
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #E76F51; 
+  }
+
+  /* Formulário */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  form input,
+  form textarea {
+    padding: 0.8rem;
+    border: 1px solid #264653;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+
+  form textarea {
+    min-height: 120px;
+    resize: vertical;         /* Deixa aumentar e diminuir a altura do campo */
+  }
+
+  form button {
+    background-color: #E76F51;   
+    color: #fff;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  form button:hover {
+    background-color: #2A9D8F;   
+  }
+
+  /* Links de contato */
+  .contato-links {
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  
+  .contato-links p {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+  }
+
+  .contato-links a {
+    color: #264653;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+
+  .contato-links a:hover {
+    color: #E76F51; 
+  }
+
+
+  /* Footer */
+  footer {
+    background-color: #264653;
+    color: #F4F4F4;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto; /* empurra o rodapé para baixo */
+  }
+
+  footer p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+  }
+
+  .footer-links {
+    margin-top: 0.5rem;
+  }
+
+  .footer-links a {
+    color: #E9C46A;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover {
+    color: #F4A261;
+  }
+
+
+
+/* Responsividade com Media Queries */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+  /* Menu */
+  nav ul {
+    flex-direction: column;   
+    gap: 1rem;
+  }
+
+  nav a {
+    font-size: 1.3rem;       /* Usando unidades de medida relativas para garantir responsividade */
+  }
+
+  /* Seções */
+  section {
+    padding: 3rem 1.5rem;      
+  }
+
+  section:first-of-type {  /* Pseudo-classe first-of-type é aplicada apenas no primeiro "irmão" de outros elementos, de um elemento container "pai" o primeiro "filho" */
+  margin-top: 100px;       /* Colocando uma margem em cima para empurrar o primeiro elemento do grupo apenas para baixo e sair de trás do Menu */
+}
+
+  section h1 {
+    font-size: 1.6rem;  
+  }
+
+  /* Cards */
+  .card {
+    padding: 1rem;
+  }
+
+  .card-img {
+    height: 220px;           
+  }
+
+  /* Botões */
+  .botao {
+    padding: 8px 12px;
+    font-size: 1rem;
+  }
+
+  /* Formulário */
+  form {
+    padding: 1rem;
+  }
+
+  form input,
+  form textarea {
+    font-size: 0.9rem;
+  }
+
+  form button {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  /* Footer */
+  footer {
+    padding: 1rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+
+  .footer-links a {
+    font-size: 0.85rem;
+    margin: 0 0.5rem;
+  }
+}
+
+
+/* Smartphones */
+@media (max-width: 480px) {
+
+  /* Menu */
+  nav ul {
+    flex-direction: column;   
+    gap: 1rem;
+  }
+
+  nav a {
+    font-size: 1.1rem;       /* Usando unidades de medida relativas para garantir responsividade */
+  }
+
+  /* Seções */
+  section {
+    padding: 2rem 1rem;      
+  }
+
+  section:first-of-type {  /* Pseudo-classe first-of-type é aplicada apenas no primeiro "irmão" de outros elementos, de um elemento container "pai" o primeiro "filho" */
+  margin-top: 100px;       /* Colocando uma margem em cima para empurrar o primeiro elemento do grupo apenas para baixo e sair de trás do Menu */
+}
+
+  section h1 {
+    font-size: 1.5rem;  
+  }
+
+  /* Cards */
+  .card {
+    padding: 1rem;
+  }
+
+  .card-img {
+    height: 160px;           
+  }
+
+  /* Botões */
+  .botao {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  /* Formulário */
+  form {
+    padding: 1rem;
+  }
+
+  form input,
+  form textarea {
+    font-size: 0.9rem;
+  }
+
+  form button {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  /* Footer */
+  footer {
+    padding: 1rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+
+  .footer-links a {
+    font-size: 0.85rem;
+    margin: 0 0.5rem;
+  }
+}
